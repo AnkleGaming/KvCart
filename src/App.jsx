@@ -71,11 +71,11 @@ const Layout = ({ children }) => {
       )}
 
       {/* Footer - show only on desktop */}
-      {!isMobile && (
+      {/* {!isMobile && (
         <footer className="mt-8 bg-gray-100 z-10">
           <Footer />
         </footer>
-      )}
+      )} */}
     </div>
   );
 };
