@@ -133,10 +133,10 @@ const MobileHeader = () => {
         </div>
 
         {/* Main Header */}
-        <header className="sticky top-0 z-10 bg-white rounded-[10px] border-b border-gray-200 px-[10px]">
-          <div className="flex items-center justify-between px-[1px] py-[5px]">
+        {/* <header className="sticky top-0 z-10 bg-white rounded-[10px] border-b border-gray-200 px-[10px]">
+          <div className="flex items-center justify-between px-[1px] py-[5px]"> */}
             {/* Search Bar */}
-            <div className="flex mx-3 relative" ref={dropdownRef}>
+            {/* <div className="flex mx-3 relative" ref={dropdownRef}>
               <div
                 className="flex items-center bg-gray-50 border border-gray-300 rounded-xl px-[20px] py-3 shadow-sm focus-within:ring-2 focus-within:ring-orange-400 transition-all"
                 onClick={() => setIsDropdownOpen(true)}
@@ -150,10 +150,10 @@ const MobileHeader = () => {
                   onFocus={() => setIsDropdownOpen(true)}
                   className="flex bg-transparent outline-none text-gray-700 placeholder-gray-400 font-normal ml-[10px] "
                 />
-              </div>
+              </div> */}
 
               {/* Dropdown Results */}
-              <AnimatePresence>
+              {/* <AnimatePresence>
                 {isDropdownOpen && (
                   <motion.div
                     initial={{ opacity: 0, y: -10 }}
@@ -198,10 +198,10 @@ const MobileHeader = () => {
                   </motion.div>
                 )}
               </AnimatePresence>
-            </div>
+            </div> */}
 
             {/* Cart Button */}
-            <div className="">
+            {/* <div className="">
               <button
                 onClick={() => navigate("/cartpage")}
                 className="m-[1px]-1 p-[10px] rounded-full border b "
@@ -214,7 +214,7 @@ const MobileHeader = () => {
               </button>
             </div>
           </div>
-        </header>
+        </header> */}
 
         {/* Fullscreen Modal */}
         <AnimatePresence>
